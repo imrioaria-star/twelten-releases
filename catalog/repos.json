@@ -32,5 +32,59 @@
       "label": "Mixed",
       "replacementFor": []
     }
-  ]
+  ],
+  "sources": {
+    "picks": [
+      {
+        "role": "manga",
+        "pkg": "eu.kanade.tachiyomi.extension.all.mangadex",
+        "extensionName": "MangaDex",
+        "sourceIds": [
+          "2499283573021220255"
+        ]
+      },
+      {
+        "role": "manhwa",
+        "pkg": "eu.kanade.tachiyomi.extension.all.webtoons",
+        "extensionName": "Webtoons.com",
+        "sourceIds": [
+          "2522335540328470744"
+        ]
+      },
+      {
+        "role": "asura",
+        "pkg": "eu.kanade.tachiyomi.extension.en.asurascans",
+        "extensionName": "Asura Scans",
+        "sourceIds": [
+          "6247824327199706550"
+        ]
+      }
+    ],
+    "fallbacks": [
+      {
+        "role": "manga",
+        "pkg": "eu.kanade.tachiyomi.extension.all.mangafire",
+        "extensionName": "MangaFire",
+        "sourceIds": [
+          "6084907896154116083"
+        ]
+      },
+      {
+        "role": "manga",
+        "pkg": "eu.kanade.tachiyomi.extension.en.weebcentral",
+        "extensionName": "Weeb Central",
+        "sourceIds": [
+          "2131019126180322627"
+        ]
+      },
+      {
+        "role": "manhwa",
+        "pkg": "eu.kanade.tachiyomi.extension.en.manhwatop",
+        "extensionName": "Manhwatop",
+        "sourceIds": [
+          "5177484976652938680"
+        ]
+      }
+    ]
+  }
 }
