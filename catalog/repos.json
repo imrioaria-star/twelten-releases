@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "repos": [
+    {
+      "name": "Keiyoushi",
+      "shorthand": "Keiyoushi",
+      "indexUrl": "https://github.com/keiyoushi/extensions/raw/repo/index.pb",
+      "website": "https://keiyoushi.github.io",
+      "signingKeyFingerprint": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2",
+      "label": "Mixed",
+      "replacementFor": [
+        "Yuzono",
+        "Yūzōnō"
+      ]
+    },
+    {
+      "name": "Suwayomi",
+      "shorthand": "Suwayomi",
+      "indexUrl": "https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/repo/index.pb",
+      "website": "https://suwayomi.org/",
+      "signingKeyFingerprint": "263228f0827ca0b66e8aad8eba50d71c0f13927fe6912520f8a05f19667283bc",
+      "label": "Mixed",
+      "replacementFor": []
+    },
+    {
+      "name": "Kavita Extension Repo",
+      "shorthand": "Kavita",
+      "indexUrl": "https://raw.githubusercontent.com/Kareadita/tach-extension/repo/index.min.json",
+      "website": "https://www.kavitareader.com/",
+      "signingKeyFingerprint": "5887aee6597996821a1f05ec0d88cac45ec2847143278ac6b1efc657bfad6be0",
+      "label": "Mixed",
+      "replacementFor": []
+    }
+  ]
+}
