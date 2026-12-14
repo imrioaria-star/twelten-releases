@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "repos": [
     {
       "name": "Keiyoushi",
@@ -44,14 +44,6 @@
         ]
       },
       {
-        "role": "manhwa",
-        "pkg": "eu.kanade.tachiyomi.extension.all.webtoons",
-        "extensionName": "Webtoons.com",
-        "sourceIds": [
-          "2522335540328470744"
-        ]
-      },
-      {
         "role": "asura",
         "pkg": "eu.kanade.tachiyomi.extension.en.asurascans",
         "extensionName": "Asura Scans",
@@ -75,14 +67,6 @@
         "extensionName": "Weeb Central",
         "sourceIds": [
           "2131019126180322627"
-        ]
-      },
-      {
-        "role": "manhwa",
-        "pkg": "eu.kanade.tachiyomi.extension.en.manhwatop",
-        "extensionName": "Manhwatop",
-        "sourceIds": [
-          "5177484976652938680"
         ]
       }
     ]
